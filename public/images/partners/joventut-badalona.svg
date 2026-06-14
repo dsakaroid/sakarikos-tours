@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 310" width="200" height="310">
+  <!-- Shield outline -->
+  <path d="M10 5 Q10 2 15 2 L90 2 Q100 2 100 0 Q100 2 110 2 L185 2 Q190 2 190 5 L190 220 Q190 280 100 305 Q10 280 10 220 Z" fill="white" stroke="#1a1a1a" stroke-width="6"/>
+  <!-- Inner shield border -->
+  <path d="M20 12 Q20 10 24 10 L90 10 Q100 10 100 8 Q100 10 110 10 L176 10 Q180 10 180 12 L180 216 Q180 270 100 293 Q20 270 20 216 Z" fill="white" stroke="#1a1a1a" stroke-width="3"/>
+  <!-- Green top section with C -->
+  <rect x="30" y="20" width="140" height="85" rx="2" fill="#006837"/>
+  <text x="100" y="85" font-family="'Georgia', serif" font-size="72" font-weight="bold" fill="white" text-anchor="middle">C</text>
+  <!-- Black middle section with J -->
+  <rect x="30" y="110" width="140" height="75" fill="#1a1a1a"/>
+  <text x="100" y="170" font-family="'Georgia', serif" font-size="68" font-weight="bold" fill="white" text-anchor="middle">J</text>
+  <!-- Green bottom section with B -->
+  <path d="M30 190 L170 190 L170 240 Q170 275 100 288 Q30 275 30 240 Z" fill="#006837"/>
+  <text x="100" y="255" font-family="'Georgia', serif" font-size="62" font-weight="bold" fill="white" text-anchor="middle">B</text>
+</svg>

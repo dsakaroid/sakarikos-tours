@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 420" width="500" height="420">
+  <!-- Olive tree -->
+  <g fill="white">
+    <!-- Trunk -->
+    <path d="M248 260 Q245 230, 244 200 Q243 185, 248 175 Q250 170, 252 175 Q257 185, 256 200 Q255 230, 252 260 Z" opacity="0.9"/>
+    <!-- Trunk base roots -->
+    <path d="M244 258 Q238 265, 230 268 Q238 270, 244 264 Z"/>
+    <path d="M256 258 Q262 265, 270 268 Q262 270, 256 264 Z"/>
+
+    <!-- Canopy - layered leaves radiating from center -->
+    <!-- Center top cluster -->
+    <ellipse cx="250" cy="100" rx="4" ry="10"/>
+    <ellipse cx="250" cy="88" rx="3.5" ry="9"/>
+    <ellipse cx="246" cy="95" rx="4" ry="9" transform="rotate(-15,246,95)"/>
+    <ellipse cx="254" cy="95" rx="4" ry="9" transform="rotate(15,254,95)"/>
+
+    <!-- Upper branches -->
+    <ellipse cx="238" cy="105" rx="4" ry="10" transform="rotate(-30,238,105)"/>
+    <ellipse cx="230" cy="110" rx="3.5" ry="9" transform="rotate(-40,230,110)"/>
+    <ellipse cx="222" cy="118" rx="3.5" ry="8" transform="rotate(-50,222,118)"/>
+    <ellipse cx="262" cy="105" rx="4" ry="10" transform="rotate(30,262,105)"/>
+    <ellipse cx="270" cy="110" rx="3.5" ry="9" transform="rotate(40,270,110)"/>
+    <ellipse cx="278" cy="118" rx="3.5" ry="8" transform="rotate(50,278,118)"/>
+
+    <!-- Mid branches spreading wider -->
+    <ellipse cx="215" cy="128" rx="3.5" ry="8" transform="rotate(-55,215,128)"/>
+    <ellipse cx="210" cy="138" rx="3" ry="7.5" transform="rotate(-60,210,138)"/>
+    <ellipse cx="207" cy="148" rx="3" ry="7" transform="rotate(-65,207,148)"/>
+    <ellipse cx="285" cy="128" rx="3.5" ry="8" transform="rotate(55,285,128)"/>
+    <ellipse cx="290" cy="138" rx="3" ry="7.5" transform="rotate(60,290,138)"/>
+    <ellipse cx="293" cy="148" rx="3" ry="7" transform="rotate(65,293,148)"/>
+
+    <!-- Inner fill leaves -->
+    <ellipse cx="235" cy="115" rx="4" ry="9" transform="rotate(-20,235,115)"/>
+    <ellipse cx="240" cy="125" rx="4" ry="8" transform="rotate(-15,240,125)"/>
+    <ellipse cx="228" cy="130" rx="3.5" ry="8" transform="rotate(-35,228,130)"/>
+    <ellipse cx="218" cy="140" rx="3" ry="7" transform="rotate(-45,218,140)"/>
+    <ellipse cx="265" cy="115" rx="4" ry="9" transform="rotate(20,265,115)"/>
+    <ellipse cx="260" cy="125" rx="4" ry="8" transform="rotate(15,260,125)"/>
+    <ellipse cx="272" cy="130" rx="3.5" ry="8" transform="rotate(35,272,130)"/>
+    <ellipse cx="282" cy="140" rx="3" ry="7" transform="rotate(45,282,140)"/>
+
+    <!-- Lower drooping branches -->
+    <ellipse cx="225" cy="150" rx="3" ry="7.5" transform="rotate(-40,225,150)"/>
+    <ellipse cx="220" cy="158" rx="3" ry="7" transform="rotate(-50,220,158)"/>
+    <ellipse cx="215" cy="165" rx="2.5" ry="6.5" transform="rotate(-60,215,165)"/>
+    <ellipse cx="275" cy="150" rx="3" ry="7.5" transform="rotate(40,275,150)"/>
+    <ellipse cx="280" cy="158" rx="3" ry="7" transform="rotate(50,280,158)"/>
+    <ellipse cx="285" cy="165" rx="2.5" ry="6.5" transform="rotate(60,285,165)"/>
+
+    <!-- Center fill -->
+    <ellipse cx="245" cy="140" rx="4" ry="8" transform="rotate(-10,245,140)"/>
+    <ellipse cx="255" cy="140" rx="4" ry="8" transform="rotate(10,255,140)"/>
+    <ellipse cx="250" cy="130" rx="4" ry="9"/>
+    <ellipse cx="250" cy="150" rx="4" ry="8"/>
+    <ellipse cx="240" cy="155" rx="3.5" ry="7" transform="rotate(-20,240,155)"/>
+    <ellipse cx="260" cy="155" rx="3.5" ry="7" transform="rotate(20,260,155)"/>
+    <ellipse cx="250" cy="165" rx="3.5" ry="7"/>
+    <ellipse cx="235" cy="165" rx="3" ry="7" transform="rotate(-25,235,165)"/>
+    <ellipse cx="265" cy="165" rx="3" ry="7" transform="rotate(25,265,165)"/>
+  </g>
+
+  <!-- GRECOTEL text -->
+  <text x="250" y="310" font-family="'Georgia','Times New Roman',serif" font-size="24" letter-spacing="12" fill="white" text-anchor="middle" font-weight="400">GRECOTEL</text>
+
+  <!-- Thin divider line -->
+  <line x1="140" y1="328" x2="360" y2="328" stroke="white" stroke-width="0.5" opacity="0.5"/>
+
+  <!-- CAPE SOUNIO text -->
+  <text x="250" y="370" font-family="'Georgia','Times New Roman',serif" font-size="38" letter-spacing="8" fill="white" text-anchor="middle" font-weight="400">CAPE SOUNIO</text>
+
+  <!-- Decorative dots -->
+  <circle cx="195" cy="395" r="1.5" fill="white" opacity="0.4"/>
+  <circle cx="250" cy="395" r="1.5" fill="white" opacity="0.4"/>
+  <circle cx="305" cy="395" r="1.5" fill="white" opacity="0.4"/>
+</svg>

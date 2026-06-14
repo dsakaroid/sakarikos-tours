@@ -1,0 +1,601 @@
+{
+  "meta": {
+    "home": {
+      "title": "Sakarikos Tours | Premier Transfer & Transportation in Athens, Greece",
+      "description": "Professional private transfers, airport pickups, sports team logistics & luxury transportation across Greece. Trusted by AEK BC, Lavrio BC & BCL Final Four. Get your quote today.",
+      "keywords": "transfer Athens, airport transfer Greece, private transfer Athens, luxury transfer Greece, minibus hire Athens, sports team transport Greece"
+    },
+    "about": {
+      "title": "About Us | Sakarikos Tours - 12+ Years of Excellence in Greece",
+      "description": "Family-owned since 2014, Sakarikos Tours has transported 200,000+ passengers across Greece. Official carriers for BCL Final Four, AEK BC, Lavrio BC & the Aegean 600 Yacht Race.",
+      "keywords": "about Sakarikos Tours, Greek transfer company, family transport business Greece, Athens transfer history"
+    },
+    "services": {
+      "title": "Services | Airport Transfers, Private Hire & Sports Logistics - Sakarikos Tours",
+      "description": "Explore our full range of transportation services: airport transfers, private point-to-point rides, sports team logistics, corporate events, minibus hire & guided tours across Greece.",
+      "keywords": "airport transfer Athens, private transfer service Greece, minibus hire Greece, sports team transport, corporate transfer Athens"
+    },
+    "fleet": {
+      "title": "Our Fleet | Luxury Sedans, Minibuses & Coaches - Sakarikos Tours",
+      "description": "Discover our modern, air-conditioned fleet of sedans, minibuses and coaches. Every vehicle is professionally maintained and driven by experienced chauffeurs.",
+      "keywords": "luxury vehicle fleet Greece, minibus hire Athens, private coach Greece, sedan transfer Athens"
+    },
+    "partners": {
+      "title": "Partners & Clients | AEK BC, Lavrio BC, BCL Final Four - Sakarikos Tours",
+      "description": "Official transportation partner for AEK BC, Lavrio BC, Basketball Champions League Final Four Athens & the Aegean 600 Yacht Race. Trusted by top European sports organisations.",
+      "keywords": "AEK BC transport, Lavrio BC transfer, BCL Final Four transportation Athens, Aegean 600 Yacht Race transport"
+    },
+    "contact": {
+      "title": "Contact Us | Get a Quote - Sakarikos Tours Athens",
+      "description": "Request a personalised quote for your transfer or transportation needs. Airport pickups, private rides, group transfers & more. Contact Sakarikos Tours today.",
+      "keywords": "contact Sakarikos Tours, transfer quote Athens, book transfer Greece, Athens airport pickup"
+    },
+    "airport-transfers": {
+      "title": "Airport Transfers Athens | Athens Airport Pickup & Drop-off - Sakarikos Tours",
+      "description": "Professional airport transfer service at Athens International Airport (El. Venizelos). Flight tracking, meet & greet, fixed prices. Book your Athens airport pickup today.",
+      "keywords": "Athens airport transfer, airport pickup Athens, El Venizelos transfer, Athens airport taxi, airport shuttle Athens Greece"
+    },
+    "private-transfers": {
+      "title": "Private Transfers Athens & Attica | Door-to-Door Service - Sakarikos Tours",
+      "description": "Premium private transfer service across Athens, Attica & beyond. Door-to-door rides to Lavrio, Piraeus, Rafina, Sounio & more. Professional drivers, luxury vehicles.",
+      "keywords": "private transfer Athens, Lavrio transfer, Piraeus transfer, Rafina transfer, Sounio transfer, Athens private car service"
+    },
+    "sports-team-logistics": {
+      "title": "Sports Team Transportation Greece | Team Logistics - Sakarikos Tours",
+      "description": "Official transportation partner for AEK BC, Lavrio BC, CSKA Moscow & BCL Final Four Athens. Professional sports team logistics with precision scheduling.",
+      "keywords": "sports team transport Greece, basketball team transfer Athens, AEK BC transport, team logistics Greece"
+    },
+    "corporate-events": {
+      "title": "Corporate & Event Transportation Athens | Executive Transfers - Sakarikos Tours",
+      "description": "Executive transfers, conference shuttles & large-scale event logistics in Athens. Official carrier for BCL Final Four & Aegean 600. Professional corporate transport.",
+      "keywords": "corporate transfer Athens, event transportation Greece, conference shuttle Athens, executive transfer Greece"
+    },
+    "minibus-coach-hire": {
+      "title": "Minibus & Coach Hire Athens | Group Transportation - Sakarikos Tours",
+      "description": "Modern air-conditioned minibuses & coaches for groups of all sizes in Athens & Greece. Perfect for corporate outings, school trips & excursions.",
+      "keywords": "minibus hire Athens, coach hire Greece, group transport Athens, minibus rental Athens, bus hire Greece"
+    },
+    "sightseeing-tours": {
+      "title": "Sightseeing & Day Tours Athens | Guided Excursions - Sakarikos Tours",
+      "description": "Explore Athens & Attica with a local driver. Customised sightseeing routes, day trips to Sounio, Delphi, Nafplio & more. Flexible timing, unforgettable experiences.",
+      "keywords": "Athens sightseeing tour, day tours Athens, Athens excursions, Sounio tour, Athens guided tour, day trips from Athens"
+    },
+    "privacy": {
+      "title": "Privacy Policy | Sakarikos Tours - Data Protection & GDPR",
+      "description": "Read Sakarikos Tours' Privacy Policy. Learn how we collect, use and protect your personal data in compliance with GDPR and Greek data protection law.",
+      "keywords": "privacy policy Sakarikos Tours, GDPR, data protection Greece, personal data transfer company"
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "fleet": "Fleet",
+    "partners": "Partners",
+    "contact": "Contact",
+    "getQuote": "Get a Quote",
+    "logoAlt": "Sakarikos Tours"
+  },
+  "hero": {
+    "badge": "Official Carriers  BCL Final Four Athens",
+    "headline": "Greece's Premier Transfer & Transportation Service",
+    "subheadline": "From Athens Airport to the Acropolis. From Piraeus Port to Lavrio. Professional, punctual and personal, every journey, every time.",
+    "ctaPrimary": "Get a Free Quote",
+    "ctaSecondary": "Explore Our Services",
+    "scrollHint": "Scroll to explore",
+    "formPickup": "Pickup Location",
+    "formPickupPlaceholder": "Airport, Hotel, Port...",
+    "formDestination": "Drop-off",
+    "formDestinationPlaceholder": "Where to?",
+    "formDate": "Travel Date",
+    "formPassengers": "Passengers",
+    "formSubmit": "Get Free Quote"
+  },
+  "services": {
+    "sectionBadge": "What We Do",
+    "sectionTitle": "Premium Transportation Services",
+    "sectionSubtitle": "Whatever your journey requires, we deliver it with professionalism, comfort and care.",
+    "items": [
+      {
+        "id": "airport",
+        "title": "Airport Transfers",
+        "description": "Seamless pickups and drop-offs at Athens International Airport (El. Venizelos). We track your flight, no waiting, no stress.",
+        "icon": "plane"
+      },
+      {
+        "id": "private",
+        "title": "Private Transfers",
+        "description": "Door-to-door private transportation anywhere in Attica and beyond: Athens, Lavrio, Piraeus, Rafina, Sounio and more.",
+        "icon": "car"
+      },
+      {
+        "id": "sports",
+        "title": "Sports Team Logistics",
+        "description": "Trusted by AEK BC, Lavrio BC, CSKA Moscow and more. We handle full team transportation with precision scheduling and complete reliability.",
+        "icon": "trophy"
+      },
+      {
+        "id": "corporate",
+        "title": "Corporate & Events",
+        "description": "Executive transfers, conference shuttles and large-scale event logistics. Official transportation carrier for the BCL Final Four Athens and Aegean 600.",
+        "icon": "briefcase"
+      },
+      {
+        "id": "minibus",
+        "title": "Minibus & Coach Hire",
+        "description": "Modern, air-conditioned minibuses and coaches for groups of all sizes. Ideal for corporate outings, school trips, and organised excursions.",
+        "icon": "bus"
+      },
+      {
+        "id": "tours",
+        "title": "Sightseeing & Day Tours",
+        "description": "Explore the best of Athens and Attica with a knowledgeable local driver. Customised routes, flexible timing, unforgettable experiences.",
+        "icon": "map"
+      }
+    ]
+  },
+  "stats": {
+    "sectionBadge": "By the Numbers",
+    "sectionTitle": "Over a Decade of Trusted Service",
+    "items": [
+      { "value": "200000", "suffix": "+", "label": "Passengers Transported" },
+      { "value": "12", "suffix": "+", "label": "Years of Experience" },
+      { "value": "40", "suffix": "+", "label": "Partner Organisations" },
+      { "value": "340", "suffix": "+", "label": "Projects Completed" }
+    ]
+  },
+  "about": {
+    "sectionBadge": "Our Story",
+    "sectionTitle": "A Family Business Built on Trust",
+    "paragraph1": "Sakarikos Tours was founded in 2014 with a single vision: to provide transportation that people can genuinely rely on. What began as a family operation in the heart of Attica has grown into one of Greece's most trusted private transfer and logistics companies.",
+    "paragraph2": "Over the past decade, we have transported over 200,000 passengers, from individual travellers arriving at Athens Airport to entire professional basketball squads competing on the European stage. Our reputation is built not on luxury marketing, but on quiet reliability: the driver is always there, the vehicle is always clean, and the journey always goes smoothly.",
+    "pillars": [
+      { "title": "Safety First", "description": "All vehicles are regularly maintained and fully licensed. Our drivers are experienced professionals committed to your safety." },
+      { "title": "Always Punctual", "description": "We track flights and monitor traffic in real time. Your time is valuable, we make sure it isn't wasted." },
+      { "title": "Truly Local", "description": "Born and based in Attica, we know every road, every port and every shortcut. Local knowledge makes every journey better." },
+      { "title": "Flexible & Personal", "description": "No two journeys are the same. We adapt to your schedule, your group size and your specific requirements." }
+    ],
+    "cta": "Learn Our Full Story"
+  },
+  "aboutPage": {
+    "heroTitle": "About Sakarikos Tours",
+    "heroSubtitle": "A family story built on roads well travelled",
+    "storyTitle": "Where It All Began",
+    "storyParagraph1": "It started with one vehicle, one family and a belief that people deserved better than unreliable, impersonal transport. In 2014, Sakarikos Tours opened its doors in Lavrio, a coastal town in eastern Attica, and began offering private transfers across the region.",
+    "storyParagraph2": "Within a year, word had spread. Lavrio BC, one of Greece's most respected basketball clubs, entrusted us with their team transportation. That relationship, which began in 2015, set the tone for everything that followed: careful, professional service built on genuine trust.",
+    "storyParagraph3": "Today we serve individual travellers, families, corporate clients and major international sports organisations. In March 2025, we became the official transportation partner of AEK BC and in May 2025 we proudly served as an official carrier for the Basketball Champions League Final Four held in Athens. We have also been a proud transportation partner of the Aegean 600 Yacht Race since 2022.",
+    "storyParagraph4": "Across nine team members, one office and 340+ completed projects, we have kept the same commitment we started with: we show up, we deliver and we care.",
+    "valuesTitle": "Why Our Clients Choose Us",
+    "teamTitle": "The People Behind the Wheel",
+    "teamSubtitle": "A small, dedicated team that takes pride in every journey.",
+    "timelineTitle": "Our Journey",
+    "timeline": [
+      { "year": "2014", "event": "Sakarikos Tours founded in Lavrio, Attica" },
+      { "year": "2015", "event": "Became official transportation partner of Lavrio BC" },
+      { "year": "2017", "event": "Transported CSKA Moscow and Unics Kazan during friendly matches in Greece" },
+      { "year": "2018", "event": "Transported Dnipro BC during the FIBA Europe Cup" },
+      { "year": "2018-2023", "event": "Served multiple European basketball clubs including Unicaja Malaga, JDA Dijon, Treviso, Nizhny Novgorod and Canarias BC" },
+      { "year": "2022", "event": "Official transportation partner of the Aegean 600 Yacht Race" },
+      { "year": "2025", "event": "Official partner of AEK BC (March) & official carrier for BCL Final Four Athens (May)" },
+      { "year": "2025", "event": "Transported Fenerbahce, Galatasaray, Nanterre 92, VEF Riga, Levice and Szolnoki Olajbanyasz during BCL and friendly matches" },
+      { "year": "2026", "event": "Started staff transportation partnership with Grecotel and transported Tofas SK and Alba Berlin during FIBA BCL." }
+    ]
+  },
+  "partners": {
+    "sectionBadge": "Trusted By",
+    "sectionTitle": "Official Partners & Clients",
+    "sectionSubtitle": "From elite basketball clubs to world-class sailing events, professional organisations trust us with their most important journeys.",
+    "teamsTitle": "Basketball Partners",
+    "eventsTitle": "Event Partners",
+    "hospitalityTitle": "Hospitality Partners",
+    "hospitality": [
+      {
+        "name": "Grecotel Cape Sounio",
+        "subtitle": "Official Staff Transportation Partner  Since March 2026",
+        "description": "Official transportation partner for the prestigious Grecotel Cape Sounio resort, providing daily staff and employee transfer services between Attica and the resort since March 2026."
+      }
+    ],
+    "teams": [
+      { "name": "AEK BC", "since": "2025", "description": "Official transportation partner for one of Greece's most historic basketball clubs, handling all team travel logistics since March 2025." },
+      { "name": "Lavrio BC", "since": "2015", "description": "Our longest-standing partner and the relationship that started it all - over a decade of seamless match-day and away-game transfers." },
+      { "name": "CSKA Moscow", "year": "2017", "description": "Provided ground transportation for the legendary Russian powerhouse during their pre-season friendly tour across Greece." },
+      { "name": "Unics Kazan", "year": "2017", "description": "Handled all ground transfers for the Tatarstan-based Russian club during their friendly match visit to Greece." },
+      { "name": "Unicaja Malaga BC", "since": "2021", "description": "Trusted transport partner for the Spanish club's regular visits to Athens for Basketball Champions League fixtures." },
+      { "name": "JDA Dijon BC", "year": "2021", "description": "Handled airport arrivals, arena transfers and hotel logistics for the French Cup champions during their BCL campaign in Greece." },
+      { "name": "Treviso BC", "year": "2022", "description": "Coordinated all ground movements for the historic Italian club during their European away games held in the Athens region." },
+      { "name": "Galatasaray BC", "year": "2025", "description": "Provided full fleet services for one of Turkey's biggest basketball clubs during their Champions League visit to Athens." },
+      { "name": "Nizhny Novgorod BC", "year": "2021", "description": "Managed transfers between Athens airport, hotel and arena for the Russian side throughout their European group-stage fixtures." },
+      { "name": "Canarias BC", "year": "2025", "description": "Delivered reliable airport-to-arena logistics for the Canary Islands club during their BCL away fixture in Greece." },
+      { "name": "Dnipro BC", "year": "2018", "description": "Transported the Ukrainian side during the FIBA Europe Cup, covering all match-day and off-day travel across Attica." },
+      { "name": "Nanterre 92", "year": "2025", "description": "Provided dedicated minibus service for the Parisian club's squad and staff during their BCL quarter-final trip to Athens." },
+      { "name": "Tofas SK", "year": "2026", "description": "Arranged complete ground transportation for the Bursa-based Turkish club during their FIBA Champions League fixture in Athens." },
+      { "name": "Alba Berlin", "year": "2026", "description": "Handled all team and delegation transfers for one of Germany's top basketball clubs during their BCL away match in Greece." },
+      { "name": "Fenerbahce BC", "year": "2025", "description": "Managed VIP ground transport for the Turkish basketball giants during a high-profile friendly match held in Athens." },
+      { "name": "VEF Riga", "year": "2025", "description": "Provided smooth airport pickups and arena shuttles for the Latvian club during their Champions League group-stage visit." },
+      { "name": "Levice", "year": "2025", "description": "Organised all ground logistics for the Slovak side's first Champions League trip to Greece, from arrival to departure." },
+      { "name": "Szolnoki Olajbanyasz", "year": "2025", "description": "Delivered punctual, comfortable transfers for the Hungarian champions throughout their BCL away-game schedule in Athens." },
+      { "name": "Joventut Badalona", "year": "2026", "description": "Provided full ground transportation for the historic Spanish club during their Basketball Champions League knockout stage visit to Athens." }
+    ],
+    "events": [
+      {
+        "name": "Basketball Champions League Final Four",
+        "subtitle": "Official Transportation Carrier  Athens  May 2025",
+        "description": "Served as an official transportation carrier for the BCL Final Four held in Athens in May 2025, one of European basketball's premier events."
+      },
+      {
+        "name": "Aegean 600 Yacht Race",
+        "subtitle": "Official Transportation Partner  Since 2022",
+        "description": "Official transportation partner for the prestigious Aegean 600, Greece's most celebrated offshore sailing race, since 2022."
+      }
+    ]
+  },
+  "testimonials": {
+    "sectionBadge": "Client Reviews",
+    "sectionTitle": "What Our Clients Say",
+    "items": [
+      {
+        "name": "Maria K.",
+        "role": "Frequent Traveller",
+        "text": "From the very first contact, the service was flawless. The driver arrived early, the vehicle was immaculate, and the whole experience exceeded every expectation. I will absolutely use Sakarikos Tours again.",
+        "rating": 5
+      },
+      {
+        "name": "Yiannis P.",
+        "role": "Business Traveller",
+        "text": "Rare to find this level of professionalism combined with genuine warmth. The team was perfectly organised and the service was outstanding from start to finish. I have already recommended them to colleagues.",
+        "rating": 5
+      },
+      {
+        "name": "Eleni M.",
+        "role": "Private Client",
+        "text": "Everything ran so smoothly I had nothing to worry about. The attention to detail and the quality of service made all the difference. I will definitely be returning, thank you for an exceptional experience.",
+        "rating": 5
+      }
+    ]
+  },
+  "fleet": {
+    "sectionBadge": "Our Fleet",
+    "sectionTitle": "Modern Vehicles. Professional Standards.",
+    "sectionSubtitle": "Every vehicle in our fleet is regularly inspected, fully licensed, and operated by a certified professional driver.",
+    "features": ["Air Conditioning", "Professional Driver", "Ample Luggage Space", "On-Time Guarantee", "Fully Licensed", "Clean & Sanitised"],
+    "categories": [
+      {
+        "id": "sedan",
+        "title": "Sedan & Taxi",
+        "capacity": "1-4 passengers",
+        "description": "Comfortable private sedans for individual travellers and small groups. Perfect for airport transfers, business travel and city rides.",
+        "features": ["Up to 4 passengers", "2-3 suitcases", "Air conditioned", "Professional driver", "Flight tracking"]
+      },
+      {
+        "id": "minibus",
+        "title": "Minibus",
+        "capacity": "8-19 passengers",
+        "description": "Spacious, modern minibuses for medium-sized groups. Ideal for team travel, family outings and corporate shuttle services.",
+        "features": ["8-19 passengers", "Large luggage area", "Air conditioned", "Comfortable seating", "Professional driver"]
+      },
+      {
+        "id": "coach",
+        "title": "Coach / Bus",
+        "capacity": "20-50+ passengers",
+        "description": "Full-size coaches for large groups, sports teams and events. Fully air-conditioned with ample luggage capacity for complete peace of mind.",
+        "features": ["20-50+ passengers", "Overhead storage", "Air conditioned", "Reclining seats", "Certified driver"]
+      }
+    ]
+  },
+  "fleetPage": {
+    "heroTitle": "Our Fleet",
+    "heroSubtitle": "Modern vehicles. Expert drivers. Every journey covered."
+  },
+  "contact": {
+    "sectionBadge": "Get in Touch",
+    "sectionTitle": "Request Your Free Quote",
+    "sectionSubtitle": "Fill in the form below and we will get back to you within a few hours with a personalised quote for your journey.",
+    "infoTitle": "Contact Information",
+    "phone": "+30 694 280 4199",
+    "email": "info@sakarikos-tours.com",
+    "instagram": "@sakarikos_tours",
+    "location": "Perikleous 5, Lavrio, Attica, Greece",
+    "hours": "Available 24/7",
+    "form": {
+      "name": "Full Name",
+      "namePlaceholder": "Your full name",
+      "email": "Email Address",
+      "emailPlaceholder": "your@email.com",
+      "phone": "Phone Number",
+      "phonePlaceholder": "+30 or international number",
+      "serviceType": "Service Type",
+      "serviceOptions": [
+        "Airport Transfer",
+        "Private Transfer",
+        "Sports Team Transport",
+        "Corporate / Event",
+        "Minibus / Coach Hire",
+        "Sightseeing Tour",
+        "Other"
+      ],
+      "pickup": "Pickup Location",
+      "pickupPlaceholder": "e.g. Athens Airport, Piraeus Port",
+      "destination": "Destination",
+      "destinationPlaceholder": "e.g. Lavrio, Athens centre",
+      "date": "Travel Date",
+      "passengers": "Number of Passengers",
+      "passengersPlaceholder": "e.g. 4",
+      "message": "Additional Details",
+      "messagePlaceholder": "Tell us anything else, flight number, special requirements, return journey, etc.",
+      "submit": "Send Enquiry",
+      "submitting": "Sending...",
+      "successTitle": "Enquiry Received!",
+      "successMessage": "Thank you for getting in touch. We will review your request and respond within a few hours.",
+      "errorMessage": "Something went wrong. Please try again or contact us directly at info@sakarikos-tours.com"
+    }
+  },
+  "contactCTA": {
+    "headline": "Ready to Book Your Transfer?",
+    "subtext": "Contact us today for a personalised quote. We respond within hours.",
+    "ctaButton": "Get a Free Quote",
+    "phone": "+30 694 280 4199"
+  },
+  "footer": {
+    "tagline": "Premier transfer & transportation services across Greece since 2014.",
+    "navigation": "Navigation",
+    "services": "Services",
+    "serviceItems": [
+      "Airport Transfers",
+      "Private Transfers",
+      "Sports Team Logistics",
+      "Corporate & Events",
+      "Minibus & Coach Hire",
+      "Sightseeing Tours"
+    ],
+    "contact": "Contact",
+    "rights": "All rights reserved.",
+    "madeWith": "Built with care in Greece",
+    "privacyPolicy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "terms": {
+    "heroTitle": "Terms of Service",
+    "heroSubtitle": "Please read these terms carefully before using our services.",
+    "lastUpdated": "Last updated: June 2026",
+    "sections": [
+      {
+        "title": "1. Introduction",
+        "content": "These Terms of Service govern your use of the website www.sakarikos-tours.com and the transportation services provided by Sakarikos Tours, a company based in Lavrio, Attica, Greece. By booking our services or using this website, you agree to be bound by these terms."
+      },
+      {
+        "title": "2. Services",
+        "content": "Sakarikos Tours provides private transfers, airport pickups and drop-offs, sports team logistics, corporate transportation, minibus and coach hire, and sightseeing tours across Greece. All services are subject to vehicle and driver availability at the time of booking. Sightseeing and day tour services cover transportation by a professional driver only. Entrance fees to archaeological sites, museums and attractions are not included and remain the responsibility of the passenger. These services do not constitute package travel arrangements within the meaning of EU Directive 2015/2302."
+      },
+      {
+        "title": "3. Bookings and Reservations",
+        "content": "Bookings can be made through our website contact form, by email at info@sakarikos-tours.com, or by telephone. A booking is confirmed only when you receive written confirmation from us. We recommend booking at least 24 hours in advance, although we will endeavour to accommodate last-minute requests where possible."
+      },
+      {
+        "title": "4. Pricing and Payment",
+        "content": "Prices are quoted in Euros and include VAT (ΦΠΑ) where applicable under Greek law. Prices are based on the details provided at the time of inquiry (route, number of passengers, vehicle type, date and time). Quoted prices include the vehicle, professional driver, fuel and tolls unless otherwise stated. Additional charges may apply for waiting time exceeding 60 minutes, changes to the agreed route or itinerary, and late-night or holiday surcharges where applicable. Any applicable waiting time or surcharge rates will be communicated to you at the time of booking or prior to the journey."
+      },
+      {
+        "title": "5. Cancellation Policy",
+        "content": "Cancellations made more than 24 hours before the scheduled pickup are free of charge. Cancellations made within 24 hours of the scheduled pickup may be subject to a cancellation fee of up to 50% of the quoted price. No-shows or cancellations at the time of the scheduled pickup will be charged the full quoted price."
+      },
+      {
+        "title": "6. Passenger Responsibilities",
+        "content": "Passengers must provide accurate pickup information, including flight numbers for airport transfers. Passengers are responsible for being at the agreed pickup location at the agreed time. All passengers must wear seatbelts at all times during the journey. Smoking, consumption of alcohol, and any illegal substances are prohibited in all vehicles. Any damage caused to the vehicle by passengers will be charged to the responsible party."
+      },
+      {
+        "title": "7. Luggage",
+        "content": "Standard luggage allowance depends on the vehicle type booked. If you have oversized luggage, sports equipment, or an unusually large number of bags, please inform us at the time of booking so we can arrange a suitable vehicle. Sakarikos Tours is not liable for damage to luggage unless caused by negligence on our part."
+      },
+      {
+        "title": "8. Liability",
+        "content": "Sakarikos Tours carries full insurance for all vehicles and passengers in accordance with Greek law. Our liability for delays is limited to circumstances within our reasonable control. We are not liable for delays caused by traffic, weather conditions, road closures, or other force majeure events. In the event of a vehicle breakdown, we will arrange an alternative vehicle as quickly as possible at no additional cost."
+      },
+      {
+        "title": "9. Changes to Service",
+        "content": "If you need to change the date, time, route, or other details of your booking, please notify us as soon as possible. We will do our best to accommodate changes, though they may be subject to availability and revised pricing."
+      },
+      {
+        "title": "10. Governing Law and Dispute Resolution",
+        "content": "These Terms of Service are governed by and construed in accordance with the laws of the Hellenic Republic (Greece). Any disputes arising from these terms or the services provided shall be subject to the exclusive jurisdiction of the courts of Athens, Greece. In accordance with EU Regulation No. 524/2013, consumers may also submit disputes for online resolution via the European Online Dispute Resolution (ODR) platform at: https://ec.europa.eu/consumers/odr"
+      },
+      {
+        "title": "11. Privacy and Data Protection",
+        "content": "Your personal data is processed in accordance with our Privacy Policy, available on our website at www.sakarikos-tours.com/privacy. By booking our services or submitting an enquiry, you acknowledge that your personal data will be processed as described therein. For any data protection enquiries, please contact us at info@sakarikos-tours.com."
+      },
+      {
+        "title": "12. Contact",
+        "content": "If you have any questions about these Terms of Service, please contact us at info@sakarikos-tours.com or call +30 694 280 4199."
+      }
+    ]
+  },
+  "privacy": {
+    "heroTitle": "Privacy Policy",
+    "heroSubtitle": "How we collect, use and protect your personal information.",
+    "lastUpdated": "Last updated: June 2026",
+    "sections": [
+      {
+        "title": "1. Introduction",
+        "content": "Sakarikos Tours is committed to protecting the privacy of our clients and website visitors. This Privacy Policy explains how we collect, use, store and protect your personal data in accordance with the General Data Protection Regulation (GDPR) and applicable Greek data protection legislation."
+      },
+      {
+        "title": "2. Data Controller",
+        "content": "The data controller is Sakarikos Tours, located at Perikleous 5, Lavrio, Attica, Greece. For any data protection inquiries, you can reach us at info@sakarikos-tours.com or +30 694 280 4199."
+      },
+      {
+        "title": "3. Information We Collect",
+        "content": "We collect the following types of personal data: Contact information (name, email address, telephone number) provided when you submit an inquiry or booking request. Journey details (pickup location, destination, travel date, number of passengers) necessary to provide our transportation services. Communication records of emails, messages and phone calls related to your booking. Website usage data collected automatically through cookies and analytics tools, such as IP address, browser type, pages visited and time spent on the site."
+      },
+      {
+        "title": "4. How We Use Your Information",
+        "content": "We use your personal data to: Process and confirm your booking or inquiry. Provide the transportation services you have requested. Communicate with you regarding your booking (confirmations, changes, follow-ups). Improve our website and services based on usage patterns. Comply with legal and regulatory obligations. We do not use your data for automated decision-making or profiling."
+      },
+      {
+        "title": "5. Legal Basis for Processing",
+        "content": "We process your personal data on the following legal bases: Contractual necessity (Article 6(1)(b) GDPR), to fulfil the transportation service you have requested or to take steps at your request prior to entering into a contract. Legitimate interest (Article 6(1)(f) GDPR), to improve our services and maintain communication relevant to your enquiry. Legal obligation (Article 6(1)(c) GDPR), to comply with applicable tax, transport and regulatory requirements under Greek and EU law."
+      },
+      {
+        "title": "6. Data Sharing",
+        "content": "We do not sell, rent or trade your personal data to third parties. We may share your data with: Our professional drivers, to the extent necessary to complete your transfer. Email service providers, solely for the purpose of processing your inquiry. Legal or regulatory authorities, if required by law. All third parties who process data on our behalf are bound by appropriate data processing agreements."
+      },
+      {
+        "title": "7. Data Retention",
+        "content": "We retain your personal data only for as long as necessary to fulfil the purposes for which it was collected. Booking information is retained for up to 5 years for accounting and legal purposes. Contact form inquiries are retained for up to 12 months. Website analytics data is anonymised and retained in aggregate form."
+      },
+      {
+        "title": "8. Cookies",
+        "content": "Our website uses only essential cookies necessary for the proper functioning of the site, such as session and security cookies. We do not currently use third-party analytics or advertising cookies. You can manage cookie settings through your browser preferences. If we introduce non-essential cookies in the future, we will update this policy and obtain your consent where required by law."
+      },
+      {
+        "title": "9. Your Rights",
+        "content": "Under the GDPR, you have the right to: Access the personal data we hold about you. Rectify any inaccurate or incomplete data. Request erasure of your data (right to be forgotten). Restrict or object to certain processing activities. Data portability, receiving your data in a structured, machine-readable format. Withdraw consent at any time where processing is based on consent. To exercise any of these rights, please contact us at info@sakarikos-tours.com. We will respond to your request within one month of receipt, as required by Article 12 of the GDPR. This period may be extended by a further two months where necessary, in which case we will inform you."
+      },
+      {
+        "title": "10. Data Security",
+        "content": "We take appropriate technical and organisational measures to protect your personal data against unauthorised access, alteration, disclosure or destruction. These measures include encrypted data transmission (SSL/TLS), secure servers, and restricted access to personal data."
+      },
+      {
+        "title": "11. Changes to This Policy",
+        "content": "We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated revision date. We encourage you to review this page periodically."
+      },
+      {
+        "title": "12. Contact",
+        "content": "If you have any questions or concerns about this Privacy Policy, please contact us at info@sakarikos-tours.com or call +30 694 280 4199. You also have the right to lodge a complaint with the Hellenic Data Protection Authority (www.dpa.gr)."
+      }
+    ]
+  },
+  "servicePages": {
+    "backToServices": "All Services",
+    "getQuote": "Get a Free Quote",
+    "callNow": "Call Now",
+    "whyChoose": "Why Choose Sakarikos Tours",
+    "faqTitle": "Frequently Asked Questions",
+    "otherServices": "Explore Our Other Services",
+    "learnMore": "Learn more",
+    "airport-transfers": {
+      "slug": "airport-transfers",
+      "heroTitle": "Athens Airport Transfers",
+      "heroSubtitle": "Seamless pickups and drop-offs at Athens International Airport (El. Venizelos). Flight tracking, no waiting, no stress.",
+      "intro": "Whether you're arriving for business or leisure, our airport transfer service ensures a smooth, stress-free start or end to your trip. We monitor your flight in real time, so even if it's delayed, your driver will be there waiting.",
+      "features": [
+        { "title": "Flight Tracking", "description": "We monitor your flight status in real time. If your arrival is delayed, we adjust — no extra charge, no stress." },
+        { "title": "Meet & Greet", "description": "Your driver waits at the arrivals hall with a name sign. Easy to find, ready to assist with your luggage." },
+        { "title": "Fixed Pricing", "description": "No surge pricing, no hidden fees. The price you're quoted is the price you pay, regardless of traffic or delays." },
+        { "title": "24/7 Availability", "description": "Early morning or late night, we operate around the clock. Every flight, every day of the year." },
+        { "title": "Modern Fleet", "description": "Travel in air-conditioned sedans, minivans or minibuses depending on your group size and luggage needs." },
+        { "title": "Child Seats Available", "description": "Travelling with children? We provide complimentary child and booster seats upon request." }
+      ],
+      "faq": [
+        { "q": "How far in advance should I book an airport transfer?", "a": "We recommend booking at least 24 hours in advance, though we often accommodate same-day requests. For peak travel seasons, earlier booking is advisable." },
+        { "q": "What happens if my flight is delayed?", "a": "We track all flights in real time. If your flight is delayed, your driver will adjust their arrival accordingly at no extra cost." },
+        { "q": "Where will my driver meet me?", "a": "Your driver will be waiting in the arrivals hall holding a sign with your name. You'll also receive their contact details beforehand." },
+        { "q": "Do you provide transfers to other airports besides Athens?", "a": "Our primary service covers Athens International Airport (El. Venizelos), but we can arrange transfers to regional airports upon request." },
+        { "q": "Can I book a return transfer as well?", "a": "Absolutely. We offer both one-way and round-trip airport transfers. You can book your return at the time of your initial booking." }
+      ]
+    },
+    "private-transfers": {
+      "slug": "private-transfers",
+      "heroTitle": "Private Transfers",
+      "heroSubtitle": "Door-to-door private transportation anywhere in Attica and beyond. Athens, Lavrio, Piraeus, Rafina, Sounio and more.",
+      "intro": "Need to get from point A to point B in comfort and style? Our private transfer service covers all of Attica and beyond. Whether it's a hotel-to-port ride or a cross-region journey, we deliver punctual, professional service every time.",
+      "features": [
+        { "title": "Door-to-Door Service", "description": "Pick up from any address, drop off at any destination. Hotels, ports, residences, offices — we come to you." },
+        { "title": "Professional Chauffeurs", "description": "Our experienced, licensed drivers know every route. Safe, courteous and always on time." },
+        { "title": "Flexible Scheduling", "description": "Need an early morning start or a late-night ride? We work around your schedule, not the other way around." },
+        { "title": "Wide Coverage Area", "description": "Athens, Lavrio, Piraeus, Rafina, Sounio, Glyfada, Vouliagmeni, and everywhere in between." },
+        { "title": "Luggage Assistance", "description": "Your driver helps with luggage at both pickup and drop-off. Travel light or travel heavy — we've got you covered." },
+        { "title": "Privacy & Comfort", "description": "Enjoy a peaceful, private journey in a clean, air-conditioned vehicle. Your comfort is our priority." }
+      ],
+      "faq": [
+        { "q": "What areas do you cover for private transfers?", "a": "We cover all of Attica including Athens, Piraeus, Lavrio, Rafina, Sounio, Vouliagmeni, and can arrange transfers to destinations across mainland Greece." },
+        { "q": "Can I make multiple stops during my transfer?", "a": "Yes, we can accommodate multiple stops along your route. Just let us know your requirements when booking." },
+        { "q": "What types of vehicles are available?", "a": "We offer sedans, minivans, minibuses, and full-size coaches (buses) depending on your group size. All vehicles are modern, clean and air-conditioned." },
+        { "q": "How is pricing determined?", "a": "Pricing is based on the distance and route. We provide fixed quotes upfront with no hidden fees or surge pricing." },
+        { "q": "Can I book a private transfer for someone else?", "a": "Of course. Many clients book transfers for family members, colleagues or business guests. Just provide the passenger's details." }
+      ]
+    },
+    "sports-team-logistics": {
+      "slug": "sports-team-logistics",
+      "heroTitle": "Sports Team Logistics",
+      "heroSubtitle": "Trusted by AEK BC, Lavrio BC, CSKA Moscow and more. Precision scheduling and complete reliability for professional teams.",
+      "intro": "When a professional sports team needs to move, there is no room for error. We have built our reputation on delivering flawless logistics for some of Europe's top basketball and sports organisations. From airport arrivals to arena departures, every movement is planned to the minute.",
+      "features": [
+        { "title": "Precision Scheduling", "description": "Every transfer is timed to match training schedules, match times and flight arrivals. Down to the minute." },
+        { "title": "Full Team Capacity", "description": "Coaches, minibuses and multiple vehicles for squads of any size, including staff, coaches and equipment." },
+        { "title": "Trusted by the Best", "description": "Official carrier for AEK BC, Lavrio BC, and the BCL Final Four Athens. Proven track record at the highest level." },
+        { "title": "Dedicated Coordinator", "description": "A single point of contact manages your entire logistics plan. No miscommunication, no surprises." },
+        { "title": "Equipment Transport", "description": "Extra space for sports equipment, medical kits and team gear. We plan the vehicle setup around your needs." },
+        { "title": "Multi-Day Operations", "description": "We support tournament-length engagements with consistent service across multiple days and locations." }
+      ],
+      "faq": [
+        { "q": "Which sports teams have you worked with?", "a": "We are the official transportation partner for AEK BC, Lavrio BC, and have served teams including CSKA Moscow and multiple Basketball Champions League participants." },
+        { "q": "Can you handle multi-day tournament logistics?", "a": "Absolutely. We were the official carriers for the BCL Final Four Athens, managing all team transportation across the entire event." },
+        { "q": "How do you handle last-minute schedule changes?", "a": "We maintain flexible operations with backup vehicles and drivers. Schedule changes are accommodated as quickly as possible." },
+        { "q": "Do you provide airport-to-arena and hotel-to-arena transfers?", "a": "Yes, we handle all legs of the journey: airport arrivals, hotel-to-venue transfers, and return trips." },
+        { "q": "Can you transport equipment as well?", "a": "Yes. We use vehicles with extra cargo space and can arrange dedicated equipment transport when needed." }
+      ]
+    },
+    "corporate-events": {
+      "slug": "corporate-events",
+      "heroTitle": "Corporate & Event Transportation",
+      "heroSubtitle": "Executive transfers, conference shuttles and large-scale event logistics. Official carrier for the BCL Final Four Athens and Aegean 600.",
+      "intro": "From intimate executive transfers to large-scale event logistics, we deliver seamless corporate transportation. Our experience with high-profile events like the BCL Final Four and the Aegean 600 Yacht Race means we understand the standards your organisation expects.",
+      "features": [
+        { "title": "Executive Service", "description": "Premium vehicles and professional chauffeurs for VIP guests, board members and C-suite executives." },
+        { "title": "Conference Shuttles", "description": "Organised shuttle services between hotels, venues and airports for conferences and corporate events." },
+        { "title": "Large-Scale Logistics", "description": "Multi-vehicle operations for events with hundreds of attendees. Coordinated, on-time, every time." },
+        { "title": "Branding Options", "description": "Vehicle signage and branding available for corporate events. Make your transportation part of the experience." },
+        { "title": "Dedicated Event Manager", "description": "A single coordinator manages your entire transport schedule, from planning to execution." },
+        { "title": "Proven Track Record", "description": "Official carrier for BCL Final Four Athens and the Aegean 600 international yacht race." }
+      ],
+      "faq": [
+        { "q": "Can you handle transportation for large corporate events?", "a": "Yes. We have managed logistics for events with hundreds of participants, including the BCL Final Four Athens." },
+        { "q": "Do you provide shuttle services between venues?", "a": "Absolutely. We set up regular shuttle routes between hotels, conference centres, airports and event venues." },
+        { "q": "Can we brand the vehicles for our event?", "a": "Yes, we offer vehicle signage and branding options for corporate clients. Contact us for details." },
+        { "q": "How far in advance should we book for a corporate event?", "a": "For large events, we recommend booking at least 2-4 weeks ahead. For smaller executive transfers, 48 hours is usually sufficient." },
+        { "q": "Do you provide invoicing for corporate clients?", "a": "Yes. We provide detailed invoices and can accommodate corporate billing requirements." }
+      ]
+    },
+    "minibus-coach-hire": {
+      "slug": "minibus-coach-hire",
+      "heroTitle": "Minibus & Coach Hire",
+      "heroSubtitle": "Modern, air-conditioned minibuses and coaches for groups of all sizes. Ideal for corporate outings, school trips and organised excursions.",
+      "intro": "Travelling as a group? Our modern fleet of minibuses and coaches makes group transportation comfortable, affordable and hassle-free. From small groups of 8 to large parties of 50+, we have the right vehicle for every occasion.",
+      "features": [
+        { "title": "Flexible Capacity", "description": "Vehicles ranging from 8-seat minibuses to 50+ seat coaches. We match the vehicle to your group size." },
+        { "title": "Air-Conditioned Comfort", "description": "All vehicles are modern, clean and fully air-conditioned for maximum passenger comfort." },
+        { "title": "Professional Drivers", "description": "Experienced, licensed drivers who know every road. Safe driving, courteous service, always on time." },
+        { "title": "School Trip Specialist", "description": "We work with schools and educational institutions for field trips, excursions and student transportation." },
+        { "title": "Full-Day & Multi-Day Hire", "description": "Book by the hour, by the day, or for extended multi-day journeys. Flexible terms to suit your schedule." },
+        { "title": "Luggage & Equipment Space", "description": "Generous luggage compartments for suitcases, sports equipment, or event materials." }
+      ],
+      "faq": [
+        { "q": "What size groups can you accommodate?", "a": "We cater to groups of all sizes, from 8-seat minibuses up to 50+ seat coaches. For very large groups, we arrange multiple vehicles." },
+        { "q": "Are your vehicles suitable for school trips?", "a": "Yes. We regularly serve schools and educational institutions and meet all safety and regulatory requirements for student transport." },
+        { "q": "Can I hire a minibus for a full day?", "a": "Absolutely. We offer hourly, full-day and multi-day hire. Let us know your itinerary and we'll provide a quote." },
+        { "q": "Is there space for luggage and equipment?", "a": "Yes. All our coaches and minibuses have generous luggage compartments suitable for suitcases, sports gear and event materials." },
+        { "q": "Do you cover destinations outside Athens?", "a": "Yes. We offer minibus and coach hire for destinations across Greece, including Delphi, Nafplio, Thessaloniki and more." }
+      ]
+    },
+    "sightseeing-tours": {
+      "slug": "sightseeing-tours",
+      "heroTitle": "Sightseeing & Day Tours",
+      "heroSubtitle": "Explore the best of Athens and Attica with a knowledgeable local driver. Customised routes, flexible timing, unforgettable experiences.",
+      "intro": "See Athens and Attica like a local. Our sightseeing service pairs you with an experienced driver who knows the hidden gems, the best viewpoints, and the stories behind every landmark. Whether you want a half-day city tour or a full-day excursion to Sounio, Delphi or Nafplio, we build the perfect itinerary around you.",
+      "features": [
+        { "title": "Custom Itineraries", "description": "No fixed routes. Tell us what you want to see, and we'll craft a personalised tour just for you." },
+        { "title": "Local Knowledge", "description": "Our drivers are born and raised in Attica. They know every shortcut, every hidden spot, every great taverna." },
+        { "title": "Flexible Duration", "description": "Half-day, full-day or multi-day tours. Your schedule, your pace, your experience." },
+        { "title": "Popular Destinations", "description": "Acropolis, Sounio, Delphi, Nafplio, Corinth, Epidaurus, and many more stunning destinations." },
+        { "title": "Comfortable Travel", "description": "Air-conditioned vehicles, bottled water, and a relaxed atmosphere. Focus on the experience, not the logistics." },
+        { "title": "Photography Stops", "description": "We know the best spots for photos. Your driver will suggest stops you won't find in any guidebook." }
+      ],
+      "faq": [
+        { "q": "Can you create a custom tour itinerary?", "a": "Absolutely. Every tour is customised to your interests and schedule. Tell us what you'd like to see and we'll plan the perfect route." },
+        { "q": "How long are typical sightseeing tours?", "a": "Tours range from 4-hour half-day experiences to full 8-10 hour day trips. Multi-day tours can also be arranged." },
+        { "q": "Do your drivers speak English?", "a": "Yes. All our drivers speak English and Greek. While they're not licensed tour guides, they have extensive local knowledge and are happy to share it." },
+        { "q": "What destinations are available for day trips?", "a": "Popular day trips include Cape Sounio, Delphi, Nafplio, Ancient Corinth, Epidaurus, Marathon, and wine regions around Attica." },
+        { "q": "Are entrance fees to sites included?", "a": "Our service covers transportation only. Entrance fees to archaeological sites, museums, etc. are paid separately by travellers." }
+      ]
+    }
+  }
+}
